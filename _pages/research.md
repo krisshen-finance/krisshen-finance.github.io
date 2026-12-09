@@ -73,6 +73,11 @@ author_profile: true
       <span class="ks-label">Congress.gov</span>
       <span><a href="https://www.congress.gov/crs-product/R48521" target="_blank">Congressional Research Service Report (2025)</a> · <a href="https://www.congress.gov/crs-product/R48885" target="_blank">Congressional Research Service Report (2026)</a></span>
     </p>
+
+    <p class="ks-note">
+      <span class="ks-label">European Union</span>
+      <span><a href="https://op.europa.eu/en/publication-detail/-/publication/b4484b0e-1e8b-11f1-8c3a-01aa75ed71a1/language-en" target="_blank">EU Competitiveness and the Innovation-Finance Nexus (2026)</a></span>
+    </p>
   </div>
 </div>
 
