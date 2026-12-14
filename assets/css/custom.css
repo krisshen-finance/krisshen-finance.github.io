@@ -564,6 +564,9 @@ html[data-theme="dark"] .pub-card__venue { color: var(--ks-accent-on-dark); }
   margin-left: 0.15rem;
 }
 
+/* Tag that continues the venue line after a comma */
+.pub-card__tag--flush { margin-left: 0; }
+
 /* --------------------------------------------------------------------------
    8. Pill links  (Internet Appendix, SSRN, slides, …)
    -------------------------------------------------------------------------- */
