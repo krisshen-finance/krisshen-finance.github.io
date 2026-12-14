@@ -24,7 +24,7 @@ author_profile: true
 
     <p class="ks-note">
       <span class="ks-label">Presentations</span>
-      <span>2026 AFA PhD Poster Session · 2025 OSU Fisher AI in Business Conference · 2025 SFA · 2025 Heterogeneous Agents in Asset Pricing · 2025 Finance Theory Group</span>
+      <span>2026 OSU Finance Brownbag · 2026 AFA PhD Poster Session · 2025 OSU Fisher AI in Business Conference · 2025 SFA · 2025 Heterogeneous Agents in Asset Pricing · 2025 Finance Theory Group</span>
     </p>
   </div>
 </div>
